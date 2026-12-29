@@ -210,7 +210,7 @@ class CuentaActivity : AppCompatActivity() {
                     otros: List<Triple<String, Double, String>>
                 ) {
                     // menu criollo combos
-                    val entradaPrecio = 4.0
+                    val entradaPrecio = 5.0
 
                     val entradasPos      = entradas.count { it > 0 }
                     val entradasNeg      = entradas.count { it < 0 }
@@ -263,7 +263,7 @@ class CuentaActivity : AppCompatActivity() {
                     }
 
                     // menu marino combos
-                    val entradaMarinaPrecio = 10.0
+                    val entradaMarinaPrecio = 12.0
 
                     val entradasMarinasPos  = entradasMarinas.count { it > 0 }
                     val entradasMarinasNeg  = entradasMarinas.count { it < 0 }
